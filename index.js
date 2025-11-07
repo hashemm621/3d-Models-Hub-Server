@@ -50,7 +50,7 @@ const middleware = async (req, res, next) => {
 };
 async function run() {
   try {
-    await client.connect();
+    // await client.connect();
 
     const db = client.db("model-hub-db");
     const modelsCollection = db.collection("models");
@@ -164,7 +164,7 @@ async function run() {
       res.send(result);
     });
 
-    await client.db("admin").command({ ping: 1 });
+    // await client.db("admin").command({ ping: 1 });
     console.log("✅ MongoDB Connected Successfully!");
   } finally {
   }
